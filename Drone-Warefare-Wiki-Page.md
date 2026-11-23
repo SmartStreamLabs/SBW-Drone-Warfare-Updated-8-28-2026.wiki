@@ -4,14 +4,6 @@ SBW: Drone Warfare adds remote aircraft, ground robots, surface and underwater v
 
 This guide describes version **1.0.14**, for **Minecraft 1.20.1 Forge** and **Minecraft 1.21.1 NeoForge**, using the matching **Superb Warfare 0.8.9 Final** dependency. Other downloads may target another SBW version. Match the download to your installation rather than mixing files with similar names.
 
-## Wiki sections
-
-- [Getting started and controls](Controls)
-- [All 25 vehicles](Vehicles)
-- [Launch platforms and carrier fleets](Launch-platforms-and-carriers)
-- [Equipment, defenses and manufacturing](Systems)
-- [Complete item reference](Items)
-- [Configuration and troubleshooting](Troubleshooting)
 
 ## Installation
 
